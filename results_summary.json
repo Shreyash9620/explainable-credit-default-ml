@@ -1,0 +1,24 @@
+{
+  "test_auc_xgb_tuned": 0.7923,
+  "test_auc_xgb_cal": 0.79,
+  "test_auc_logreg": 0.7615,
+  "test_auc_rf": 0.7867,
+  "test_ks_xgb_cal": 0.4419,
+  "test_brier_uncal": 0.131,
+  "test_brier_cal": 0.1315,
+  "test_ece_uncal": 0.0086,
+  "test_ece_cal": 0.0132,
+  "threshold": 0.16,
+  "cost_saving_pct": 27.293014952019632,
+  "recall_05": 0.355,
+  "recall_star": 0.804,
+  "shap_rho_mean": 0.8616748768472904,
+  "shap_top5_overlap": 0.64,
+  "top_features": [
+    "PAY_0",
+    "MONTHS_LATE",
+    "MAX_DELAY",
+    "PAY_AMT2",
+    "PAY_AMT1"
+  ]
+}
